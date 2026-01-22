@@ -1,0 +1,27 @@
+{
+  "name": "krx-js-client",
+  "version": "1.0.0",
+  "description": "KRX Javascript Client and Trigger Batch",
+  "type": "module",
+  "bin": {
+    "krx-trigger": "./bin/krx-trigger.js"
+  },
+  "files": [
+    "index.js",
+    "krx_data_client.js",
+    "trigger_batch.js",
+    "bin/krx-trigger.js",
+    "README.md",
+    "README_ko.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0",
+    "dotenv": "^16.4.7"
+  },
+  "author": "",
+  "license": "ISC"
+}
